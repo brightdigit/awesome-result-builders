@@ -59,7 +59,7 @@ Create and work with presentations, video projects, and other documents.
 
 Compose music and sound with Swift.
 
-- [MusicPlaygournd](https://github.com/1amageek/MusicPlaygournd) - Native macOS live music editor powered by the SwiftMusic DSL. ★ 122 · updated Oct 2026
+- [MusicPlaygournd](https://github.com/1amageek/MusicPlaygournd) - Native macOS live music editor powered by the SwiftMusic DSL. ★ 123 · updated Oct 2026
 
 ## 3D & CAD
 
